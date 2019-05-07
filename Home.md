@@ -2,9 +2,8 @@
 Content will be provided upon first release.
 ## Getting Started
 * What is Hygiene?
-* How to sanitize your code.
+* Identifying and cleaning smelly code.
 * Improper cleaning and its consequences.
-* How to get clean.
 * Provided Sanitizers.
 * Supplements to better disinfect your code.
   * Libraries
