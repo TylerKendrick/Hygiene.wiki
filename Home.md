@@ -7,7 +7,14 @@ Content will be provided upon first release.
 * How to get clean.
 * Provided Sanitizers.
 * Supplements to better disinfect your code.
-** Validation (AArnott)
-** Fluent Validations
-** Polly
-** Humanizer
+  * Libraries
+    * Validation (AArnott)
+    * Fluent Validations
+    * Polly
+    * Humanizer
+    * Code Contracts
+  * Analyzers
+    * Puma
+    * Sonar
+    * Rosylnator
+    * Microsoft Code Analysis
