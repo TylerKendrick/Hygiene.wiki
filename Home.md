@@ -14,24 +14,22 @@ Refusing to clean your inputs means that you can open your system to potential v
 
 ## Provided Sanitizers.
 ### String Sanitizer
-`
+```csharp
+    var configuration = new SanitizerConfigurationProvider(builder
+        => builder.ForType((ref string input)
+            => input = input.Trim('-')));
 
-            var configuration = new SanitizerConfigurationProvider(builder
-                => builder.ForType((ref string input)
-                    => input = input.Trim('-')));
-
-            var sanitizer = configuration.CreateSanitizer<string>();
-`
+    var sanitizer = configuration.CreateSanitizer<string>();
+```
 
 ## Supplements to better disinfect your code.
 * Libraries
-  * Validation (AArnott)
-  * Fluent Validations
-  * Polly
-  * Humanizer
-  * Code Contracts
+  * [Validation](https://github.com/aarnott/Validation) (AArnott)
+  * [Fluent Validations](https://github.com/JeremySkinner/FluentValidation)
+  * [Polly](https://github.com/App-vNext/Polly)
+  * [Humanizer](https://github.com/Humanizr/Humanizer)
+  * [Code Contracts](https://github.com/microsoft/CodeContracts)
 * Analyzers
-  * Puma
-  * Sonar
-  * Rosylnator
-  * Microsoft Code Analysis
+  * [Puma](https://github.com/pumasecurity/puma-scan)
+  * [Sonar](https://github.com/SonarSource/sonarqube)
+  * [Rosylnator](https://github.com/JosefPihrt/Roslynator)
